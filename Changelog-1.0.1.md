@@ -1,0 +1,2 @@
+- Bugfix: World Generation doesn't work right, if the centre is 0 0 and radius is a multiple of 32 or the centre is not of four regions.
+- Mod now works for Forge 1.16.1-32.0.67 and later

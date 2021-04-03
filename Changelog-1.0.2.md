@@ -1,0 +1,1 @@
+- Bugfix: pregen list showed "World PreGen Tasklist:" instead of "World PreGen Tasklist is empty.", if the task list is empty and inverted.

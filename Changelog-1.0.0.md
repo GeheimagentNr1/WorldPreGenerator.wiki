@@ -1,0 +1,2 @@
+- Pre generation tasks can be started, cancelled, cleared and listed
+- Pre generation tasks can be run for any dimension

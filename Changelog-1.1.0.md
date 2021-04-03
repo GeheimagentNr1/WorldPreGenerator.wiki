@@ -1,0 +1,1 @@
+- Added the /pregen sendFeedback [<isFeedbackEnabled>] command. With it the progression feedback can be en- or disabled.

@@ -1,0 +1,6 @@
+- IMPORTANT: Changed COMMON config to SERVER config, the name changed from "world_pre_generator.toml" to "world_pre_generator-server.toml". The config can now can be found in the "serverconfig" directory in the "world" directory
+- Updated mod metadata
+- Pre-generation tasks now can be paused and resumed.
+- The pre-generation can now be done parallel. It can be configured in the config.
+- Print and save times can now be configured in the config.
+- Chunks already generated are now skipped and not loaded for faster pre-generation.

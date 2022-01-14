@@ -1,0 +1,1 @@
+- Fixed WorldPreGenerator for Forge version 39.0.19 and above

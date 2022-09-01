@@ -1,0 +1,1 @@
+- Fix Server crash after finishing a non-parallel pre generation process

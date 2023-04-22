@@ -1,7 +1,7 @@
 Welcome to the World Pre Generator wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/world-pre-generator).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/world-pre-generator) and [Modrinth](https://modrinth.com/mod/world-pre-generator).  
 
 ## Versions
 * [[1.X.X]]

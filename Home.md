@@ -7,6 +7,7 @@ It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wor
 * [[1.X.X]]
 * [[2.X.X]]
 * [[3.X.X]] (Current)
+* [[4.X.X]]
 
 ## Support
 Support                   | Supported Minecraft Versions

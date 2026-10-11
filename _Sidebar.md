@@ -18,6 +18,9 @@
 * [[3.0.0|Changelog 3.0.0]]
 * [[3.0.1|Changelog 3.0.1]]
 * [[4.0.0|Changelog 4.0.0]]
+* [[4.0.1|Changelog 4.0.1]]
 * [[5.0.0|Changelog 5.0.0]]
+* [[5.0.1|Changelog 5.0.1]]
+* [[5.0.2|Changelog 5.0.2]]
 
 [Download](https://www.curseforge.com/minecraft/mc-mods/world-pre-generator/files)
